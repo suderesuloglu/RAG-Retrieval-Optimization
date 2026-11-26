@@ -1,0 +1,9 @@
+gradio
+datasets
+pandas
+numpy
+sentence-transformers
+rank-bm25
+scipy
+matplotlib
+tqdm
