@@ -1,0 +1,2 @@
+comparison,metric,queries,mean_difference,wilcoxon_statistic,p_value,improved,worsened
+Adaptive vs Fixed Hybrid,nDCG@10,300,-0.002958266360796499,386.5,0.7507937283484832,21,19
